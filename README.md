@@ -1,6 +1,6 @@
 # Prazer meu nobre, me chamo Tiago de Freitas Machado!
 
-![Screenshot do Meu Projeto](/public/Logo.png)
+![Screenshot do Meu Projeto](/frontend/public/Logo.png)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/tiagofreitasmachado/)
 [![Portifólio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://portfolio-pessoal-mu-virid.vercel.app)
